@@ -1,0 +1,11 @@
+{
+  "name": "pi-lsp-skill",
+  "version": "0.1.0",
+  "description": "Pi package: full LSP language-server features via a shell CLI skill, plus automatic post-edit diagnostics",
+  "keywords": [
+    "pi-package",
+    "skill",
+    "lsp"
+  ],
+  "license": "MIT"
+}
