@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 node_modules/
+target/
+.bloop/
+.bsp/
+.metals/
+lsp-examples/golang/lsptest
